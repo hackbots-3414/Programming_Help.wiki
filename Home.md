@@ -13,3 +13,6 @@ Navigation
 - [Rev Robotics SparkMax](https://docs.revrobotics.com/sparkmax/)
 - [Java 11 Base](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/module-summary.html)
 
+# Hardware Debugging
+ - [Gamepad Tester](https://gamepad-tester.com/)
+
