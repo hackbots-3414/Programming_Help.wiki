@@ -18,13 +18,9 @@ https://www.kauailabs.com/navx-mxp/
 The white, rectangular motor controllers we used with the Neo motors.  Need the Windows client and check for firmware updates.
 https://www.revrobotics.com/sparkmax-software/
 
-# CTRE Talon SRX / Phoenix Tuner for Pneumatics and PDP
+# CTRE Talon SRX / Falcon FX / Phoenix Tuner for Pneumatics and PDP
 For the rest of the devices on our CAN bus, look for the Phoenix Tuner as well as firmware updates: 
-http://www.ctr-electronics.com/talon-srx.html#product_tabs_technical_resources
-
-## CTRE Falcon FX
-
-Same installer as above, firmware updates here: http://www.ctr-electronics.com/control-system/motor-control/talon-fx.html#product_tabs_technical_resources
+https://store.ctr-electronics.com/software/
 
 # Limelight
 Used for vision processing: 
