@@ -11,7 +11,7 @@ All of the steps below work on Windows 10 and 11, the operating systems on the H
 
 Recommended order:
 1. [Git and GitHub](https://github.com/hackbots-3414/Programming_Help/wiki/Git-and-GitHub)
-1. Main, RobotContainer, println, [Command Framework](https://docs.wpilib.org/en/stable/docs/software/commandbased/index.html), looping, SmartDashboard
+1. Main, RobotContainer, println, [Command Framework](https://docs.wpilib.org/en/stable/docs/software/commandbased/index.html), looping, SmartDashboard for auton selection
 1. DefaultTeleopCommand
 1. DriveStraight
 1. Turn
