@@ -9,7 +9,7 @@ All of the steps below work on Windows 10 and 11, the operating systems on the H
 1. Ensure all Software We Track is current
 1. Setup a directory on your laptop to work from
 
-Recommended order:
+# Recommended order for exercises
 1. [Git and GitHub](https://github.com/hackbots-3414/Programming_Help/wiki/Git-and-GitHub)
 1. Main, RobotContainer, println, [Command Framework](https://docs.wpilib.org/en/stable/docs/software/commandbased/index.html), looping, SmartDashboard for auton selection
 1. DefaultTeleopCommand
