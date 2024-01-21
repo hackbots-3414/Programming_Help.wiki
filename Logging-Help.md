@@ -19,43 +19,44 @@ They have a great tutorial here: https://sematext.com/blog/logging-levels/
 
 # Adding slf4j and logback to an FRC VS Code project
 ## build.gradle
-Above the simulation GUI support section, add the following:
+Per https://docs.wpilib.org/en/stable/docs/software/advanced-gradlerio/external-libraries.html:
+Above the dependencies section, add the following:
+    
+    repositories {
+        mavenCentral()
+    }
 
-    // Add logging from StrykeForce example
-    implementation "org.slf4j:slf4j-api:1.7.30"
-    implementation "ch.qos.logback:logback-classic:${logbackVersion}"
+Then, within dependencies, after wpi.java.vendor.java(), add:
 
-## gradle.properties
-Create a new file, `gradle.properties`, at the project root, if it does not already exist.  Add a line:
-
-    logbackVersion = 1.2.3
-
-This will allow you to change the version of logback more easily.  Curious the example didn't do the same for slf4j.  We probably want to update that in the future as we get comfortable with it.
+    // adding logging support, latest for slf4j and logback (they work together)
+    implementation "org.slf4j:slf4j-api:2.0.1"
+    implementation "ch.qos.logback:logback-classic:1.4.14"
 
 ## logback.xml
 Create a folder under `src/main` called `resources` if it does not exist.  Files in this folder are meant for configuration among other things.  Create the logback.xml file here to control logging output.
 
-    <!-- Logback Configuration from swerve_testing -->
+   <!-- Logback Configuration from swerve_testing -->
 
-    <configuration>
+   <configuration>
 
-      <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
-        <encoder>
-          <pattern>%date{mm:ss.SSS} [%thread] %highlight(%-5level) %logger{20} - %message %n</pattern>
-        </encoder>
-      </appender>
+     <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+       <encoder>
+         <pattern>%date{mm:ss.SSS} [%thread] %highlight(%-5level) %logger{20} - %message %n</pattern>
+       </encoder>
+     </appender>
 
-      <logger name="frc.robot.commands" level="INFO"/>
-      <!--logger name="frc.robot.commands.MrZPrintCommand" level="TRACE"/-->
+     <logger name="frc.robot.commands" level="INFO"/>
+     <!--logger name="frc.robot.subsystems.GamepieceFinder" level="TRACE"/-->
 
-      <root level="WARN">
-        <appender-ref ref="STDOUT"/>
-      </root>
+     <root level="WARN">
+       <appender-ref ref="STDOUT"/>
+     </root>
 
     </configuration>
+
 The configuration above uses System.out (sometimes called "console", or std. out, as that was what we had Back In The Day), "appending" messages to it given the specified pattern.  It adds a little color to the more important logging levels and will tell you which class the message is coming from.
 
-Messages coming from the package, `frc.robot.commands`, will display only when INFO, WARN, or ERROR.  The commented line shows how to turn on TRACE for a specific command, which will cause every log message in that class to print.  This is good for triage, but is not something you want to do in competition.
+Messages coming from the package, `frc.robot.commands`, will display only when INFO, WARN, or ERROR.  The commented line shows how to turn on TRACE for a specific class (subsystem in this case), which will cause every log message in that class to print.  This is good for triage, but is not something you want to do in competition.
 
 Lastly, the "root" appender is set to WARN.  This is usually where you want it, as it governs all loggers not otherwise explicitly mentioned.  Setting to ALL or TRACE will make for a very full screen.
 
