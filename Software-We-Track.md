@@ -14,13 +14,17 @@ You may want git Bash too: https://gitforwindows.org/
 For autonomous navigation:
 https://www.kauailabs.com/navx-mxp/
 
-# Rev Robotics Spark Max
-The white, rectangular motor controllers we used with the Neo motors.  Need the Windows client and check for firmware updates.
-https://www.revrobotics.com/sparkmax-software/
-
 # CTRE Talon SRX / Falcon FX / Phoenix Tuner for Pneumatics and PDP
 For the rest of the devices on our CAN bus, look for the Phoenix Tuner as well as firmware updates: 
 https://store.ctr-electronics.com/software/
+
+# Rev Robotics
+The white, rectangular motor controllers we used with the Neo motors.  Need the Windows client and check for firmware updates.
+https://docs.revrobotics.com/rev-hardware-client/gs/install
+
+# Photon Vision
+Used for AprilTag recognition:
+https://photonvision.org/downloads.html
 
 # Limelight
 Used for vision processing: 
