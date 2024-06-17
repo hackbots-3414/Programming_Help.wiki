@@ -9,21 +9,9 @@ All of the steps below work on Windows 10 and 11, the operating systems on the H
 1. Ensure all Software We Track is current
 1. Setup a directory on your laptop to work from
 
-# Recommended order for exercises
-1. [Git and GitHub](https://github.com/hackbots-3414/Programming_Help/wiki/Git-and-GitHub)
-1. Main, RobotContainer, println, [Command Framework](https://docs.wpilib.org/en/stable/docs/software/commandbased/index.html), looping, SmartDashboard for auton selection
-1. DefaultTeleopCommand
-1. DriveStraight
-1. Turn
-1. Driving straighter with tankDrive + left and right encoder comparison
-1. Driving straighter with NavX
-1. Motion profiling [tools](https://docs.wpilib.org/en/stable/docs/software/pathplanning/system-identification/introduction.html)
-1. PID Turn with [NavX example](https://pdocs.kauailabs.com/navx-mxp/examples/rotate-to-angle-2/)
-1. [Path Weaver](https://docs.wpilib.org/en/stable/docs/software/pathplanning/index.html)
-
 # Critical Concepts
-1. [Git and GitHub](https://github.com/hackbots-3414/Programming_Help/wiki/Git-and-GitHub)
-1. Java basics
+1. [Git and GitHub](https://github.com/hackbots-3414/Programming_Help/wiki/Git-and-GitHub), [docs.wpilib's Git and GitHub Intro](https://docs.wpilib.org/en/stable/docs/software/basic-programming/git-getting-started.html)
+1. [Java basics](https://www.codecademy.com/catalog/language/java)
 - Language
 - main()
 - class
@@ -33,9 +21,19 @@ All of the steps below work on Windows 10 and 11, the operating systems on the H
 - control flow (if / then / else)
 - looping (for / while / do while)
 - [Logging](https://github.com/hackbots-3414/Programming_Help/wiki/Logging-Help)
-3. Unit tests
+3. [Unit tests](https://junit.org/junit5/docs/current/user-guide/)
 1. [Command Framework](https://docs.wpilib.org/en/stable/docs/software/commandbased/index.html)
 1. Controller Inputs (Joystick, XBoxController)
 1. Sensor Inputs (IR, Encoder, Pigeon2)
-1. LED Outputs
+1. [LED Outputs](https://github.com/CrossTheRoadElec/Phoenix5-Examples/tree/master/Java%20General/CANdle)
 1. Motor Outputs
+1. [Odometry](https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/intro-and-chassis-speeds.html#what-is-odometry)
+1. [Swerve Drive](https://v6.docs.ctr-electronics.com/en/stable/docs/tuner/tuner-swerve/index.html)
+
+## Advanced Topics
+11. PID
+1. [Path Planning](https://pathplanner.dev/home.html)
+1. [April Tags](https://docs.photonvision.org/en/latest/docs/apriltag-pipelines/index.html)
+1. Algorithmic thinking / command sequencing
+1. [AI Object Detection](https://docs.photonvision.org/en/latest/docs/objectDetection/index.html)
+1. [State space and model-based control](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/state-space/state-space-intro.html)
