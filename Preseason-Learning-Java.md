@@ -23,7 +23,7 @@ All of the steps below work on Windows 10 and 11, the operating systems on the H
 - [Logging](https://github.com/hackbots-3414/Programming_Help/wiki/Logging-Help)
 3. [Unit tests](https://junit.org/junit5/docs/current/user-guide/)
 1. [Command Framework](https://docs.wpilib.org/en/stable/docs/software/commandbased/index.html)
-1. Controller Inputs (Joystick, XBoxController)
+1. [Controller Inputs (Joystick, XBoxController)](https://docs.wpilib.org/en/stable/docs/software/basic-programming/joystick.html)
 1. Sensor Inputs (IR, Encoder, Pigeon2)
 1. [LED Outputs](https://github.com/CrossTheRoadElec/Phoenix5-Examples/tree/master/Java%20General/CANdle)
 1. Motor Outputs
@@ -34,6 +34,6 @@ All of the steps below work on Windows 10 and 11, the operating systems on the H
 11. PID
 1. [Path Planning](https://pathplanner.dev/home.html)
 1. [April Tags](https://docs.photonvision.org/en/latest/docs/apriltag-pipelines/index.html)
-1. Algorithmic thinking / command sequencing
+1. [Algorithmic thinking / command sequencing](https://docs.wpilib.org/en/stable/docs/software/commandbased/command-compositions.html)
 1. [AI Object Detection](https://docs.photonvision.org/en/latest/docs/objectDetection/index.html)
 1. [State space and model-based control](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/state-space/state-space-intro.html)
