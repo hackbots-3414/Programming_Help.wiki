@@ -20,3 +20,22 @@ All of the steps below work on Windows 10 and 11, the operating systems on the H
 1. Motion profiling [tools](https://docs.wpilib.org/en/stable/docs/software/pathplanning/system-identification/introduction.html)
 1. PID Turn with [NavX example](https://pdocs.kauailabs.com/navx-mxp/examples/rotate-to-angle-2/)
 1. [Path Weaver](https://docs.wpilib.org/en/stable/docs/software/pathplanning/index.html)
+
+# Critical Concepts
+1. [Git and GitHub](https://github.com/hackbots-3414/Programming_Help/wiki/Git-and-GitHub)
+1. Java basics
+1.1 Language
+1.1.1 main()
+1.1.1 class
+1.1.1 visibility modifiers (public vs. private)
+1.1.1 inheritance
+1.1.1 Methods
+1.1.1 control flow (if / then / else)
+1.1.1 looping (for / while / do while)
+1.1 [Logging](https://github.com/hackbots-3414/Programming_Help/wiki/Logging-Help)
+1. Unit tests
+1. [Command Framework](https://docs.wpilib.org/en/stable/docs/software/commandbased/index.html)
+1. Controller Inputs (Joystick, XBoxController)
+1. Sensor Inputs (IR, Encoder, Pigeon2)
+1. LED Outputs
+1. Motor Outputs
