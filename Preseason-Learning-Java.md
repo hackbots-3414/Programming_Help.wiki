@@ -24,9 +24,9 @@ All of the steps below work on Windows 10 and 11, the operating systems on the H
 3. [Unit tests](https://junit.org/junit5/docs/current/user-guide/)
 1. [Command Framework](https://docs.wpilib.org/en/stable/docs/software/commandbased/index.html)
 1. [Controller Inputs (Joystick, XBoxController)](https://docs.wpilib.org/en/stable/docs/software/basic-programming/joystick.html)
-1. Sensor Inputs (IR, Encoder, Pigeon2)
+1. Sensor Inputs ([IR](https://docs.wpilib.org/en/stable/docs/hardware/sensors/digital-inputs-hardware.html), [Encoder](https://github.com/hackbots-3414/2024_CRESCENDO/blob/main/2024-CRESCENDO/src/main/java/frc/robot/subsystems/Elevator.java#L172), [Pigeon2](https://github.com/CrossTheRoadElec/Phoenix6-Examples/tree/main/java/Pigeon2))
 1. [LED Outputs](https://github.com/CrossTheRoadElec/Phoenix5-Examples/tree/master/Java%20General/CANdle)
-1. Motor Outputs
+1. [Motor Outputs](https://api.ctr-electronics.com/phoenix6/release/java/com/ctre/phoenix6/hardware/TalonFX.html#set(double))
 1. [Odometry](https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/intro-and-chassis-speeds.html#what-is-odometry)
 1. [Swerve Drive](https://v6.docs.ctr-electronics.com/en/stable/docs/tuner/tuner-swerve/index.html)
 
