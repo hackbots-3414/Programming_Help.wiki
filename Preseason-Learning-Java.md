@@ -21,8 +21,9 @@ All of the steps below work on Windows 10 and 11, the operating systems on the H
 - control flow (if / then / else)
 - looping (for / while / do while)
 - [Logging](https://github.com/hackbots-3414/Programming_Help/wiki/Logging-Help)
-3. [Unit tests](https://junit.org/junit5/docs/current/user-guide/)
-1. [Command Framework](https://docs.wpilib.org/en/stable/docs/software/commandbased/index.html)
+3. [Unit tests](https://junit.org/junit5/docs/current/user-guide/) 
+- Note that after adding src/test/java, you may need to run Ctrl-Shift-P Java:Clean Java Language Server Workspace to get the JUnit tests on the vscode classpath
+4. [Command Framework](https://docs.wpilib.org/en/stable/docs/software/commandbased/index.html)
 1. [Controller Inputs (Joystick, XBoxController)](https://docs.wpilib.org/en/stable/docs/software/basic-programming/joystick.html)
 1. Sensor Inputs ([IR](https://docs.wpilib.org/en/stable/docs/hardware/sensors/digital-inputs-hardware.html), [Encoder](https://github.com/hackbots-3414/2024_CRESCENDO/blob/main/2024-CRESCENDO/src/main/java/frc/robot/subsystems/Elevator.java#L172), [Pigeon2](https://github.com/CrossTheRoadElec/Phoenix6-Examples/tree/main/java/Pigeon2))
 1. [LED Outputs](https://github.com/CrossTheRoadElec/Phoenix5-Examples/tree/master/Java%20General/CANdle)
