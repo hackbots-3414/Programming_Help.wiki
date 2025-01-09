@@ -38,8 +38,6 @@ Create a folder under `src/main` called `resources` if it does not exist.  Files
 
     <configuration>
 
-    <configuration>
-
      <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
        <encoder>
          <pattern>%date{mm:ss.SSS} [%thread] %highlight(%-5level) %logger{20} - %message %n</pattern>
