@@ -35,8 +35,11 @@ Then, within dependencies, after wpi.java.vendor.java(), add:
 ## logback.xml
 Create a folder under `src/main` called `resources` if it does not exist.  Files in this folder are meant for configuration among other things.  Create the logback.xml file here to control logging output.
 
-   <!-- heres a comment so the following line will show up. Github flavored markdown is kinda weird. -->
-   <configuration>
+
+    <configuration>
+
+    <configuration>
+
      <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
        <encoder>
          <pattern>%date{mm:ss.SSS} [%thread] %highlight(%-5level) %logger{20} - %message %n</pattern>
