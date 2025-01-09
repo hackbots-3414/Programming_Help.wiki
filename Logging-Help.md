@@ -37,6 +37,7 @@ Create a folder under `src/main` called `resources` if it does not exist.  Files
 
    <!-- heres a comment so the following line will show up. Github flavored markdown is kinda weird. -->
    <configuration>
+   <configuration>
 
      <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
        <encoder>
