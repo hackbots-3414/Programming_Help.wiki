@@ -34,3 +34,8 @@ https://limelightvision.io/pages/downloads
 The older Lenovos seem to be better at flashing the FRC radio.  We must flash after every competition.
 
 https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/radio-programming.html (2020 uses same firmware as 2019, but good to have link in case we need to reflash)
+
+# Grapple Hook Robotics
+Software to configure the ThriftyBot LaserCAN
+
+https://github.com/GrappleRobotics/GrappleHook
