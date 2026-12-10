@@ -7,6 +7,7 @@ Navigation
 
 # Docs
 - [FRC Programming Intro - Zero to Robot](https://docs.wpilib.org/en/stable/)
+- [The Programming Reference Book (Hackbots considers this best practices)](https://therekrab.github.io/frc-programming-reference/index.html)
 - [WPILib Javadoc](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/)
 - [NavX MXP Javadoc](https://www.kauailabs.com/public_files/navx-mxp/apidocs/java/com/kauailabs/navx/frc/package-summary.html)
 - [CTRE Talon FX Home](http://www.ctr-electronics.com/control-system/motor-control/talon-fx.html#product_tabs_technical_resources)
