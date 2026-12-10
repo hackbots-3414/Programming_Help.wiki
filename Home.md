@@ -3,6 +3,7 @@ Welcome to the Programming_Help wiki!
 Navigation
 - [Software we track](https://github.com/hackbots-3414/Programming_Help/wiki/Software-We-Track)
 - [Logging help](https://github.com/hackbots-3414/Programming_Help/wiki/Logging-Help)
+- [Fix VS Code taking a LONG time to load Java](https://github.com/hackbots-3414/Programming_Help/wiki/Fix-VS-Code-taking-a-LONG-time-to-load-Java)
 
 # Docs
 - [FRC Programming Intro - Zero to Robot](https://docs.wpilib.org/en/stable/)
